@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "title": "Placeholder news story",
+      "date": "2026-12-01",
+      "category": "School news",
+      "pinned": true,
+      "image": "",
+      "summary": "A one-line summary.",
+      "body": "Full text goes here."
+    },
+    {
+      "title": "Another placeholder story",
+      "date": "2026-11-15",
+      "category": "Sports",
+      "pinned": false,
+      "image": "",
+      "summary": "A one-line summary.",
+      "body": ""
+    }
+  ]
+}

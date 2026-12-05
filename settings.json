@@ -1,0 +1,1077 @@
+{
+  "school": {
+    "name": "School Name",
+    "title": "School Name: Prospectus",
+    "initials": "SN",
+    "motto": "Placeholder motto",
+    "crest": "",
+    "favicon": ""
+  },
+  "contact": {
+    "phone": "08000000000",
+    "whatsapp": "08000000000",
+    "email": "admissions@example.com",
+    "address": "Placeholder address, city, state",
+    "country_code": "234"
+  },
+  "currency": {
+    "symbol": "₦"
+  },
+  "theme": {
+    "cover": "#3a2216",
+    "cover_text": "#f6ece0",
+    "paper": "#fdfaf6",
+    "paper2": "#f3ebe1",
+    "ink": "#2b1a10",
+    "muted": "#7a6656",
+    "accent": "#a1633a",
+    "line": "#d8c8b8",
+    "layout": "sheets",
+    "heading_weight": "300",
+    "radius": 2,
+    "base_size": 16,
+    "content_width": 1040,
+    "crest_opacity": 0.06,
+    "motion": true
+  },
+  "switches": {
+    "letter": true,
+    "pullquote": true,
+    "glance": true,
+    "values": true,
+    "houses": true,
+    "stages_day": true,
+    "stages_entrance": true,
+    "boarding_visiting": true,
+    "boarding_routine": true,
+    "boarding_includes": true,
+    "boarding_packing": true,
+    "boarding_rules": true,
+    "boarding_parents": true,
+    "steps": true,
+    "finder": true,
+    "scholarships": true,
+    "adm_downloads": true,
+    "results_numbers": true,
+    "results_awards": true,
+    "staff_search": true,
+    "clubs": true,
+    "facilities": true,
+    "news_pinned": true,
+    "calendar_subscribe": true,
+    "families_portal": true,
+    "families_contacts": true,
+    "families_uniform": true,
+    "families_downloads": true,
+    "families_transport": true,
+    "families_menu": true,
+    "families_pta": true,
+    "families_wellbeing": true,
+    "tour_countdown": true,
+    "crest_watermark": true,
+    "text_toggle": true,
+    "wa_float": true,
+    "notices": true,
+    "term_banner": true,
+    "newsletter_signup": true,
+    "toc_in_cover": true
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "Our new site is coming soon."
+  },
+  "term_banner": {
+    "enabled": false,
+    "title": "Welcome back",
+    "text": "Placeholder resumption message.",
+    "link": "#calendar",
+    "link_label": "See term dates"
+  },
+  "notices": [
+    {
+      "text": "Placeholder notice: edit or remove me in the admin.",
+      "link": "#calendar",
+      "start": "",
+      "end": ""
+    }
+  ],
+  "header": {
+    "cta_label": "Apply",
+    "cta_link": "#admissions"
+  },
+  "cover": {
+    "photo": "",
+    "overlay": 0.6,
+    "session": "Prospectus 2027/2028",
+    "text": "A short sentence about the school, who it serves and what makes it different.",
+    "buttons": [
+      {
+        "label": "Apply now",
+        "link": "#admissions",
+        "style": "solid"
+      },
+      {
+        "label": "Book a tour",
+        "link": "#tours",
+        "style": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "welcome",
+      "enabled": true,
+      "title": "Welcome",
+      "standfirst": "A letter from the Principal.",
+      "nav": "Welcome",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "stages",
+      "enabled": true,
+      "title": "Our stages",
+      "standfirst": "Nursery, Primary and Secondary.",
+      "nav": "Stages",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "boarding",
+      "enabled": true,
+      "title": "Boarding life",
+      "standfirst": "Day and boarding.",
+      "nav": "Boarding",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "admissions",
+      "enabled": true,
+      "title": "Admissions",
+      "standfirst": "How to join us.",
+      "nav": "Admissions",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "fees",
+      "enabled": true,
+      "title": "School fees",
+      "standfirst": "",
+      "nav": "Fees",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "results",
+      "enabled": true,
+      "title": "Results and achievements",
+      "standfirst": "",
+      "nav": "Results",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "staff",
+      "enabled": true,
+      "title": "Our staff",
+      "standfirst": "",
+      "nav": "Staff",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "life",
+      "enabled": true,
+      "title": "Life at school",
+      "standfirst": "Clubs, activities and facilities.",
+      "nav": "Life",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "news",
+      "enabled": true,
+      "title": "News",
+      "standfirst": "",
+      "nav": "News",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "calendar",
+      "enabled": true,
+      "title": "Term dates and calendar",
+      "standfirst": "",
+      "nav": "Calendar",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "families",
+      "enabled": true,
+      "title": "For current families",
+      "standfirst": "",
+      "nav": "Families",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "tours",
+      "enabled": true,
+      "title": "Open day and tours",
+      "standfirst": "",
+      "nav": "Tours",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "voices",
+      "enabled": true,
+      "title": "Voices",
+      "standfirst": "",
+      "nav": "Voices",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "careers",
+      "enabled": true,
+      "title": "Careers",
+      "standfirst": "",
+      "nav": "Careers",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "gallery",
+      "enabled": true,
+      "title": "Gallery",
+      "standfirst": "",
+      "nav": "Gallery",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "faq",
+      "enabled": true,
+      "title": "Questions",
+      "standfirst": "",
+      "nav": "FAQ",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "documents",
+      "enabled": true,
+      "title": "Documents and policies",
+      "standfirst": "",
+      "nav": "Documents",
+      "tint": true,
+      "bg": "",
+      "color": ""
+    },
+    {
+      "id": "contact",
+      "enabled": true,
+      "title": "Contact",
+      "standfirst": "",
+      "nav": "Contact",
+      "tint": false,
+      "bg": "",
+      "color": ""
+    }
+  ],
+  "welcome": {
+    "letter": "Placeholder letter from the Principal. Write a few short paragraphs about the school, its values and its welcome to families.\nA second paragraph goes here.",
+    "name": "Principal Name",
+    "title": "Principal",
+    "signature": "",
+    "quote": "A short line from the Principal or the school motto."
+  },
+  "glance": [
+    {
+      "label": "Founded",
+      "value": "0000"
+    },
+    {
+      "label": "Pupils",
+      "value": "000"
+    },
+    {
+      "label": "Teachers",
+      "value": "00"
+    },
+    {
+      "label": "Average class size",
+      "value": "00"
+    },
+    {
+      "label": "Campus",
+      "value": "00 acres"
+    }
+  ],
+  "values": [
+    {
+      "title": "Value one",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Value two",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Value three",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Value four",
+      "text": "Placeholder text."
+    }
+  ],
+  "houses": [
+    {
+      "name": "House One",
+      "color": "#8b2f2f",
+      "text": "Placeholder text."
+    },
+    {
+      "name": "House Two",
+      "color": "#2f5d8b",
+      "text": "Placeholder text."
+    },
+    {
+      "name": "House Three",
+      "color": "#2f8b4f",
+      "text": "Placeholder text."
+    },
+    {
+      "name": "House Four",
+      "color": "#c49a2c",
+      "text": "Placeholder text."
+    }
+  ],
+  "stages": [
+    {
+      "name": "Nursery",
+      "ages": "Ages 2 to 5",
+      "tagline": "Placeholder tagline for Nursery",
+      "ethos": "Placeholder text about the ethos of this stage.",
+      "curriculum": "Placeholder text about the Nigerian curriculum for this stage.",
+      "highlights": "Placeholder highlight one\nPlaceholder highlight two\nPlaceholder highlight three",
+      "entrance": "Placeholder text about entry and assessment.",
+      "photo": "",
+      "day": [
+        {
+          "time": "8:00",
+          "activity": "Arrival"
+        },
+        {
+          "time": "8:30",
+          "activity": "Assembly"
+        },
+        {
+          "time": "9:00",
+          "activity": "Lessons"
+        },
+        {
+          "time": "13:00",
+          "activity": "Lunch"
+        },
+        {
+          "time": "15:00",
+          "activity": "Close"
+        }
+      ]
+    },
+    {
+      "name": "Primary",
+      "ages": "Primary 1 to 6",
+      "tagline": "Placeholder tagline for Primary",
+      "ethos": "Placeholder text about the ethos of this stage.",
+      "curriculum": "Placeholder text about the Nigerian curriculum for this stage.",
+      "highlights": "Placeholder highlight one\nPlaceholder highlight two\nPlaceholder highlight three",
+      "entrance": "Placeholder text about entry and assessment.",
+      "photo": "",
+      "day": [
+        {
+          "time": "8:00",
+          "activity": "Arrival"
+        },
+        {
+          "time": "8:30",
+          "activity": "Assembly"
+        },
+        {
+          "time": "9:00",
+          "activity": "Lessons"
+        },
+        {
+          "time": "13:00",
+          "activity": "Lunch"
+        },
+        {
+          "time": "15:00",
+          "activity": "Close"
+        }
+      ]
+    },
+    {
+      "name": "Secondary",
+      "ages": "JSS 1 to SS 3",
+      "tagline": "Placeholder tagline for Secondary",
+      "ethos": "Placeholder text about the ethos of this stage.",
+      "curriculum": "Placeholder text about the Nigerian curriculum for this stage.",
+      "highlights": "Placeholder highlight one\nPlaceholder highlight two\nPlaceholder highlight three",
+      "entrance": "Placeholder text about entry and assessment.",
+      "photo": "",
+      "day": [
+        {
+          "time": "8:00",
+          "activity": "Arrival"
+        },
+        {
+          "time": "8:30",
+          "activity": "Assembly"
+        },
+        {
+          "time": "9:00",
+          "activity": "Lessons"
+        },
+        {
+          "time": "13:00",
+          "activity": "Lunch"
+        },
+        {
+          "time": "15:00",
+          "activity": "Close"
+        }
+      ]
+    }
+  ],
+  "boarding": {
+    "intro": "Placeholder text about boarding life, care and community.\nA second paragraph goes here.",
+    "visiting": "Placeholder days",
+    "exeat": "Placeholder dates",
+    "routine": [
+      {
+        "time": "6:00",
+        "activity": "Rise and prepare"
+      },
+      {
+        "time": "7:00",
+        "activity": "Breakfast"
+      },
+      {
+        "time": "16:00",
+        "activity": "Activities"
+      },
+      {
+        "time": "18:00",
+        "activity": "Prep"
+      },
+      {
+        "time": "21:00",
+        "activity": "Lights out"
+      }
+    ],
+    "includes": "Meals\nLaundry\nHouse care\nEvening prep supervision",
+    "packing": "Placeholder item one\nPlaceholder item two\nPlaceholder item three",
+    "rules": "Placeholder boarding rules.",
+    "parents": [
+      {
+        "name": "Placeholder Name",
+        "role": "House parent",
+        "photo": "",
+        "email": ""
+      },
+      {
+        "name": "Placeholder Name",
+        "role": "Matron",
+        "photo": "",
+        "email": ""
+      }
+    ]
+  },
+  "admissions": {
+    "intro": "Placeholder text welcoming new families.",
+    "steps": [
+      {
+        "title": "Enquire",
+        "date": "",
+        "text": "Placeholder text."
+      },
+      {
+        "title": "Visit the school",
+        "date": "",
+        "text": "Placeholder text."
+      },
+      {
+        "title": "Entrance assessment",
+        "date": "Placeholder date",
+        "text": "Placeholder text."
+      },
+      {
+        "title": "Offer and acceptance",
+        "date": "",
+        "text": "Placeholder text."
+      },
+      {
+        "title": "Pay fees and join",
+        "date": "",
+        "text": "Placeholder text."
+      }
+    ],
+    "age_map": [
+      {
+        "from": 2,
+        "to": 4,
+        "class_name": "Nursery",
+        "stage": "Nursery"
+      },
+      {
+        "from": 5,
+        "to": 10,
+        "class_name": "Primary 1 to 5",
+        "stage": "Primary"
+      },
+      {
+        "from": 11,
+        "to": 16,
+        "class_name": "JSS and SS",
+        "stage": "Secondary"
+      }
+    ],
+    "scholarships": "Placeholder text about scholarships and bursaries."
+  },
+  "fees": {
+    "public": true,
+    "private_message": "Fees are shared on request.",
+    "tables": [
+      {
+        "title": "Day pupils, per term",
+        "note": "Placeholder note.",
+        "rows": [
+          {
+            "label": "Nursery",
+            "amount": "000000",
+            "note": ""
+          },
+          {
+            "label": "Primary",
+            "amount": "000000",
+            "note": ""
+          },
+          {
+            "label": "Secondary",
+            "amount": "000000",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "title": "Boarding, per term",
+        "note": "",
+        "rows": [
+          {
+            "label": "Boarding fee",
+            "amount": "000000",
+            "note": "On top of tuition"
+          }
+        ]
+      }
+    ],
+    "bank_name": "Bank name",
+    "account_name": "Account name",
+    "account_number": "0000000000",
+    "pay_note": "Placeholder note on sending proof of payment."
+  },
+  "results": {
+    "numbers": [
+      {
+        "number": "00%",
+        "label": "WAEC credit passes",
+        "year": "0000"
+      },
+      {
+        "number": "00%",
+        "label": "NECO credit passes",
+        "year": "0000"
+      },
+      {
+        "number": "00",
+        "label": "Common Entrance placements",
+        "year": "0000"
+      }
+    ],
+    "awards": [
+      {
+        "title": "Placeholder award",
+        "text": "Placeholder text."
+      },
+      {
+        "title": "Placeholder award",
+        "text": "Placeholder text."
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Debate",
+      "stage": "Secondary",
+      "day": "Tuesday",
+      "text": "Placeholder text."
+    },
+    {
+      "name": "Football",
+      "stage": "Primary",
+      "day": "Friday",
+      "text": "Placeholder text."
+    },
+    {
+      "name": "Art",
+      "stage": "Nursery",
+      "day": "Wednesday",
+      "text": "Placeholder text."
+    }
+  ],
+  "facilities": [
+    {
+      "title": "Library",
+      "text": "Placeholder text.",
+      "image": ""
+    },
+    {
+      "title": "Science laboratory",
+      "text": "Placeholder text.",
+      "image": ""
+    },
+    {
+      "title": "Sports field",
+      "text": "Placeholder text.",
+      "image": ""
+    }
+  ],
+  "families": {
+    "portal": {
+      "label": "Open the parent portal",
+      "link": "",
+      "text": "Placeholder: link to your existing portal."
+    },
+    "contacts": [
+      {
+        "office": "Admissions",
+        "topic": "New applications",
+        "phone": "08000000000",
+        "whatsapp": "08000000000",
+        "email": ""
+      },
+      {
+        "office": "Accounts",
+        "topic": "Fees",
+        "phone": "08000000000",
+        "whatsapp": "",
+        "email": ""
+      },
+      {
+        "office": "Boarding",
+        "topic": "Hostels and visiting",
+        "phone": "08000000000",
+        "whatsapp": "",
+        "email": ""
+      }
+    ],
+    "uniform": "Placeholder text about uniform and the bookshop.",
+    "download_categories": "Uniform, Book list, Timetable",
+    "transport": [
+      {
+        "route": "Route A",
+        "stops": "Placeholder stops",
+        "time": "6:30"
+      }
+    ],
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Placeholder meal"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Placeholder meal"
+      }
+    ],
+    "pta": "Placeholder text about the PTA.",
+    "wellbeing": "Placeholder text about wellbeing, the counsellor and safeguarding."
+  },
+  "tours": {
+    "title": "Open day",
+    "date": "2027-02-20T10:00:00+01:00",
+    "venue": "Placeholder venue",
+    "text": "Placeholder text inviting families to visit."
+  },
+  "voices": [
+    {
+      "name": "Placeholder name",
+      "role": "Parent",
+      "text": "A short comment goes here.",
+      "photo": ""
+    },
+    {
+      "name": "Another name",
+      "role": "Alumnus",
+      "text": "Another short comment.",
+      "photo": ""
+    }
+  ],
+  "careers": {
+    "intro": "Placeholder text about joining the team.",
+    "vacancies": [
+      {
+        "title": "Placeholder vacancy",
+        "type": "Full time",
+        "deadline": "Placeholder date",
+        "text": "Placeholder text."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "topic": "Admissions",
+      "q": "Placeholder question?",
+      "a": "Placeholder answer."
+    },
+    {
+      "topic": "Fees",
+      "q": "Placeholder question?",
+      "a": "Placeholder answer."
+    },
+    {
+      "topic": "Boarding",
+      "q": "Placeholder question?",
+      "a": "Placeholder answer."
+    }
+  ],
+  "campuses": [
+    {
+      "name": "Main campus",
+      "address": "Placeholder address",
+      "hours": "Mon to Fri, 8am to 4pm",
+      "phone": "08000000000",
+      "whatsapp": "08000000000",
+      "lat": "9.0765",
+      "lng": "7.3986"
+    }
+  ],
+  "forms": {
+    "admission": {
+      "enabled": true,
+      "intro": "Tell us about your child.",
+      "button": "Submit application",
+      "success": "Thank you. Admissions will contact you.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Child full name",
+          "name": "child_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Date of birth",
+          "name": "dob",
+          "type": "date",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Class applying for",
+          "name": "class",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Boarding option",
+          "name": "boarding",
+          "type": "select",
+          "required": true,
+          "options": "Day,Weekly boarder,Full boarder"
+        },
+        {
+          "label": "Parent or guardian name",
+          "name": "parent_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Email",
+          "name": "email",
+          "type": "email",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Previous school",
+          "name": "prev_school",
+          "type": "text",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Anything we should know",
+          "name": "notes",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "I agree to be contacted",
+          "name": "consent",
+          "type": "checkbox",
+          "required": true,
+          "options": ""
+        }
+      ]
+    },
+    "enquiry": {
+      "enabled": true,
+      "intro": "",
+      "button": "Send",
+      "success": "Thank you. We will reply soon.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Message",
+          "name": "message",
+          "type": "textarea",
+          "required": true,
+          "options": ""
+        }
+      ]
+    },
+    "tour": {
+      "enabled": true,
+      "intro": "Book a place at the open day or a private visit.",
+      "button": "Book",
+      "success": "Thank you. We will confirm.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Number of guests",
+          "name": "guests",
+          "type": "number",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Preferred date",
+          "name": "date",
+          "type": "date",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Open day or private visit",
+          "name": "kind",
+          "type": "select",
+          "required": true,
+          "options": "Open day,Private visit"
+        }
+      ]
+    },
+    "meeting": {
+      "enabled": true,
+      "intro": "",
+      "button": "Request meeting",
+      "success": "Thank you. The school will respond.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Parent name",
+          "name": "parent_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Child name and class",
+          "name": "child",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Teacher or topic",
+          "name": "topic",
+          "type": "text",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Preferred times",
+          "name": "times",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        }
+      ]
+    },
+    "career": {
+      "enabled": true,
+      "intro": "",
+      "button": "Apply",
+      "success": "Thank you. We will review your application.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Email",
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Role applying for",
+          "name": "role",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Link to your CV",
+          "name": "cv_link",
+          "type": "text",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Message",
+          "name": "message",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        }
+      ]
+    },
+    "newsletter": {
+      "enabled": true,
+      "intro": "",
+      "button": "Subscribe",
+      "success": "Thank you. You are subscribed.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Email",
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "options": ""
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "enabled": true,
+    "text": "Placeholder privacy notice: say how the school uses and protects the personal data of children and families, and who to contact about it."
+  },
+  "whatsapp": {
+    "enabled": true,
+    "message": "Hello, I would like to ask about admissions."
+  },
+  "footer": {
+    "about": "Placeholder one-line description of the school.",
+    "links": [],
+    "social": [
+      {
+        "label": "Facebook",
+        "url": "#"
+      },
+      {
+        "label": "Instagram",
+        "url": "#"
+      }
+    ],
+    "legal": "Placeholder registration, approval and legal text."
+  }
+}

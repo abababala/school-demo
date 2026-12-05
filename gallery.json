@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "album": "Placeholder album",
+      "date": "2026-11-10",
+      "photos": [
+        {
+          "image": "",
+          "caption": "Placeholder photo"
+        }
+      ]
+    }
+  ]
+}

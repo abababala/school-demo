@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "title": "Placeholder term begins",
+      "date": "2027-01-10T08:00:00+01:00",
+      "end": "",
+      "type": "Term",
+      "boarding": false,
+      "text": "Details go here.",
+      "keep_past": false
+    },
+    {
+      "title": "Placeholder open day",
+      "date": "2027-02-20T10:00:00+01:00",
+      "end": "",
+      "type": "Event",
+      "boarding": false,
+      "text": "",
+      "keep_past": false
+    },
+    {
+      "title": "Placeholder boarders return",
+      "date": "2027-01-09T14:00:00+01:00",
+      "end": "",
+      "type": "Boarding",
+      "boarding": true,
+      "text": "",
+      "keep_past": false
+    },
+    {
+      "title": "Placeholder mid-term break",
+      "date": "2027-02-25T08:00:00+01:00",
+      "end": "2027-03-01T08:00:00+01:00",
+      "type": "Holiday",
+      "boarding": false,
+      "text": "",
+      "keep_past": false
+    }
+  ]
+}

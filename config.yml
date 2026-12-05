@@ -1,0 +1,1926 @@
+backend:
+  name: github
+  repo: abababala/school-demo
+  branch: main
+media_folder: assets/uploads
+public_folder: assets/uploads
+locale: en
+collections:
+- name: site
+  label: Site
+  files:
+  - name: settings
+    label: Settings and content
+    file: settings.json
+    format: json
+    fields:
+    - name: school
+      label: Name, crest and motto
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: name
+        label: Name
+        widget: School name
+        required: false
+      - name: title
+        label: Title
+        widget: Browser tab title
+        required: false
+      - name: initials
+        label: Initials
+        widget: Initials on placeholder crest
+        required: false
+        hint: 1 or 2 letters
+      - name: motto
+        label: Motto
+        widget: Motto
+        required: false
+      - name: crest
+        label: Crest or logo
+        widget: image
+        required: false
+      - name: favicon
+        label: Favicon
+        widget: image
+        required: false
+    - name: contact
+      label: Contact
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: phone
+        label: Phone
+        widget: Phone
+        required: false
+      - name: whatsapp
+        label: Whatsapp
+        widget: WhatsApp number
+        required: false
+      - name: email
+        label: Email
+        widget: Email
+        required: false
+      - name: address
+        label: Address
+        widget: text
+        required: false
+      - name: country_code
+        label: Country code
+        widget: Country code
+        required: false
+        hint: 234 for Nigeria
+    - name: currency
+      label: Currency
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: symbol
+        label: Symbol
+        widget: Symbol
+        required: false
+        hint: For example ₦
+    - name: theme
+      label: Look and colors
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: cover
+        label: Cover and background (brown)
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: cover_text
+        label: Text on cover
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: paper
+        label: Page paper (white)
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: paper2
+        label: Tinted paper
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: ink
+        label: Text
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: muted
+        label: Muted text
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: accent
+        label: Accent
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: line
+        label: Rules and lines
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: layout
+        label: Page style
+        widget: select
+        required: false
+        options:
+        - label: Sheets on a cover, like a bound prospectus
+          value: sheets
+        - label: Flat, continuous white pages
+          value: flat
+      - name: heading_weight
+        label: Headline weight
+        widget: select
+        required: false
+        options:
+        - '200'
+        - '300'
+        - '400'
+        - '500'
+        - '700'
+      - name: radius
+        label: Corner roundness (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 16
+        step: 1
+      - name: base_size
+        label: Base text size (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 14
+        max: 20
+        step: 1
+      - name: content_width
+        label: Page width (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 860
+        max: 1400
+        step: 20
+      - name: crest_opacity
+        label: Crest watermark strength
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 0.3
+        step: 0.01
+      - name: motion
+        label: Animations on
+        widget: boolean
+        required: false
+        default: true
+    - name: switches
+      label: 'Switches: turn any block on or off'
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: letter
+        label: Principal letter
+        widget: boolean
+        required: false
+        default: true
+      - name: pullquote
+        label: Pull quote
+        widget: boolean
+        required: false
+        default: true
+      - name: glance
+        label: At a glance panel
+        widget: boolean
+        required: false
+        default: true
+      - name: values
+        label: Values
+        widget: boolean
+        required: false
+        default: true
+      - name: houses
+        label: Houses
+        widget: boolean
+        required: false
+        default: true
+      - name: stages_day
+        label: A day in each stage
+        widget: boolean
+        required: false
+        default: true
+      - name: stages_entrance
+        label: Entry and assessment text
+        widget: boolean
+        required: false
+        default: true
+      - name: boarding_visiting
+        label: Boarding visiting box
+        widget: boolean
+        required: false
+        default: true
+      - name: boarding_routine
+        label: Boarding day timeline
+        widget: boolean
+        required: false
+        default: true
+      - name: boarding_includes
+        label: What boarding includes
+        widget: boolean
+        required: false
+        default: true
+      - name: boarding_packing
+        label: Packing checklist
+        widget: boolean
+        required: false
+        default: true
+      - name: boarding_rules
+        label: Boarding rules
+        widget: boolean
+        required: false
+        default: true
+      - name: boarding_parents
+        label: House parents
+        widget: boolean
+        required: false
+        default: true
+      - name: steps
+        label: Admission steps
+        widget: boolean
+        required: false
+        default: true
+      - name: finder
+        label: Age and class finder
+        widget: boolean
+        required: false
+        default: true
+      - name: scholarships
+        label: Scholarships
+        widget: boolean
+        required: false
+        default: true
+      - name: adm_downloads
+        label: Admission downloads
+        widget: boolean
+        required: false
+        default: true
+      - name: results_numbers
+        label: Results numbers
+        widget: boolean
+        required: false
+        default: true
+      - name: results_awards
+        label: Awards
+        widget: boolean
+        required: false
+        default: true
+      - name: staff_search
+        label: Staff search box
+        widget: boolean
+        required: false
+        default: true
+      - name: clubs
+        label: Clubs and activities
+        widget: boolean
+        required: false
+        default: true
+      - name: facilities
+        label: Facilities
+        widget: boolean
+        required: false
+        default: true
+      - name: news_pinned
+        label: Pin featured news first
+        widget: boolean
+        required: false
+        default: true
+      - name: calendar_subscribe
+        label: Add all dates to calendar button
+        widget: boolean
+        required: false
+        default: true
+      - name: families_portal
+        label: Parent portal button
+        widget: boolean
+        required: false
+        default: true
+      - name: families_contacts
+        label: Who to contact
+        widget: boolean
+        required: false
+        default: true
+      - name: families_uniform
+        label: Uniform and books
+        widget: boolean
+        required: false
+        default: true
+      - name: families_downloads
+        label: Lists and timetables
+        widget: boolean
+        required: false
+        default: true
+      - name: families_transport
+        label: Bus routes
+        widget: boolean
+        required: false
+        default: true
+      - name: families_menu
+        label: Canteen menu
+        widget: boolean
+        required: false
+        default: true
+      - name: families_pta
+        label: PTA
+        widget: boolean
+        required: false
+        default: true
+      - name: families_wellbeing
+        label: Wellbeing and safeguarding
+        widget: boolean
+        required: false
+        default: true
+      - name: tour_countdown
+        label: Open day countdown
+        widget: boolean
+        required: false
+        default: true
+      - name: crest_watermark
+        label: Crest watermark on pages
+        widget: boolean
+        required: false
+        default: true
+      - name: text_toggle
+        label: Larger text button
+        widget: boolean
+        required: false
+        default: true
+      - name: wa_float
+        label: WhatsApp button
+        widget: boolean
+        required: false
+        default: true
+      - name: notices
+        label: Notice strips at top
+        widget: boolean
+        required: false
+        default: true
+      - name: term_banner
+        label: Term banner at top
+        widget: boolean
+        required: false
+        default: true
+      - name: newsletter_signup
+        label: Newsletter signup in footer
+        widget: boolean
+        required: false
+        default: true
+      - name: toc_in_cover
+        label: Contents list on the cover
+        widget: boolean
+        required: false
+        default: true
+    - name: maintenance
+      label: Coming soon mode
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Hide site behind a message
+        widget: boolean
+        required: false
+        default: false
+      - name: message
+        label: Message
+        widget: text
+        required: false
+        hint: Add ?preview=1 to the address to still see the real site.
+    - name: term_banner
+      label: Term banner
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show
+        widget: boolean
+        required: false
+        default: false
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: text
+        label: Text
+        widget: Text
+        required: false
+      - name: link
+        label: Link
+        widget: Link
+        required: false
+      - name: link_label
+        label: Link label
+        widget: Link label
+        required: false
+    - name: notices
+      label: Notice strips
+      widget: list
+      required: false
+      fields:
+      - name: text
+        label: Text
+        widget: Notice
+        required: false
+      - name: link
+        label: Link
+        widget: Link
+        required: false
+      - name: start
+        label: Start
+        widget: Show from
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00'
+      - name: end
+        label: End
+        widget: Hide after
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00'
+      summary: '{{text}}'
+    - name: header
+      label: Header button
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: cta_label
+        label: Cta label
+        widget: Label
+        required: false
+      - name: cta_link
+        label: Cta link
+        widget: Link
+        required: false
+    - name: cover
+      label: Cover page
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: photo
+        label: Background photo (optional)
+        widget: image
+        required: false
+      - name: overlay
+        label: Photo darkness
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 0.9
+        step: 0.05
+      - name: session
+        label: Session
+        widget: Session line, e.g. Prospectus 2027/2028
+        required: false
+      - name: text
+        label: Short text
+        widget: text
+        required: false
+      - name: buttons
+        label: Buttons
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: link
+          label: Link
+          widget: Link
+          required: false
+        - name: style
+          label: Style
+          widget: select
+          required: false
+          options:
+          - solid
+          - outline
+        summary: '{{label}}'
+    - name: sections
+      label: 'Chapters: order, on/off, look'
+      widget: list
+      required: false
+      fields:
+      - name: id
+        label: Chapter
+        widget: select
+        required: false
+        options:
+        - welcome
+        - stages
+        - boarding
+        - admissions
+        - fees
+        - results
+        - staff
+        - life
+        - news
+        - calendar
+        - families
+        - tours
+        - voices
+        - careers
+        - gallery
+        - faq
+        - documents
+        - contact
+      - name: enabled
+        label: Show chapter
+        widget: boolean
+        required: false
+        default: true
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: standfirst
+        label: Line under the title
+        widget: text
+        required: false
+      - name: nav
+        label: Nav
+        widget: Menu label
+        required: false
+      - name: tint
+        label: Tinted paper
+        widget: boolean
+        required: false
+        default: false
+      - name: bg
+        label: Paper color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: color
+        label: Text color
+        widget: color
+        required: false
+        enableAlpha: false
+      summary: '{{title}}'
+      hint: Drag to reorder. Chapter numbers and the contents list update themselves.
+    - name: welcome
+      label: Principal letter
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: letter
+        label: Letter
+        widget: text
+        required: false
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: signature
+        label: Signature image
+        widget: image
+        required: false
+      - name: quote
+        label: Quote
+        widget: Pull quote
+        required: false
+    - name: glance
+      label: At a glance
+      widget: list
+      required: false
+      fields:
+      - name: label
+        label: Label
+        widget: Label
+        required: false
+      - name: value
+        label: Value
+        widget: Value
+        required: false
+      summary: '{{label}}'
+    - name: values
+      label: Values
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      summary: '{{title}}'
+    - name: houses
+      label: Houses
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: color
+        label: Color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      summary: '{{name}}'
+    - name: stages
+      label: Stages
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: ages
+        label: Ages
+        widget: Ages or classes
+        required: false
+      - name: tagline
+        label: Tagline
+        widget: Tagline
+        required: false
+      - name: ethos
+        label: Ethos
+        widget: text
+        required: false
+      - name: curriculum
+        label: Curriculum
+        widget: text
+        required: false
+      - name: highlights
+        label: Highlights, one per line
+        widget: text
+        required: false
+      - name: entrance
+        label: Entry and assessment
+        widget: text
+        required: false
+      - name: photo
+        label: Photo
+        widget: image
+        required: false
+      - name: day
+        label: A day in this stage
+        widget: list
+        required: false
+        fields:
+        - name: time
+          label: Time
+          widget: Time
+          required: false
+        - name: activity
+          label: Activity
+          widget: Activity
+          required: false
+        summary: '{{time}}'
+      summary: '{{name}}'
+    - name: boarding
+      label: Boarding
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: intro
+        label: Introduction
+        widget: text
+        required: false
+      - name: visiting
+        label: Visiting
+        widget: Visiting days
+        required: false
+      - name: exeat
+        label: Exeat
+        widget: Exeat
+        required: false
+      - name: routine
+        label: Boarding day
+        widget: list
+        required: false
+        fields:
+        - name: time
+          label: Time
+          widget: Time
+          required: false
+        - name: activity
+          label: Activity
+          widget: Activity
+          required: false
+        summary: '{{time}}'
+      - name: includes
+        label: What fees include, one per line
+        widget: text
+        required: false
+      - name: packing
+        label: What to pack, one per line
+        widget: text
+        required: false
+      - name: rules
+        label: Rules
+        widget: text
+        required: false
+      - name: parents
+        label: House parents
+        widget: list
+        required: false
+        fields:
+        - name: name
+          label: Name
+          widget: Name
+          required: false
+        - name: role
+          label: Role
+          widget: Role
+          required: false
+        - name: photo
+          label: Photo
+          widget: image
+          required: false
+        - name: email
+          label: Email
+          widget: Email
+          required: false
+        summary: '{{name}}'
+    - name: admissions
+      label: Admissions
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: intro
+        label: Introduction
+        widget: text
+        required: false
+      - name: steps
+        label: Steps
+        widget: list
+        required: false
+        fields:
+        - name: title
+          label: Title
+          widget: Step
+          required: false
+        - name: date
+          label: Date
+          widget: Date or deadline
+          required: false
+        - name: text
+          label: Text
+          widget: text
+          required: false
+        summary: '{{title}}'
+      - name: age_map
+        label: Age and class finder
+        widget: list
+        required: false
+        fields:
+        - name: from
+          label: From age
+          widget: number
+          required: false
+          value_type: float
+          min: 0
+          max: 25
+          step: 1
+        - name: to
+          label: To age
+          widget: number
+          required: false
+          value_type: float
+          min: 0
+          max: 25
+          step: 1
+        - name: class_name
+          label: Class name
+          widget: Class
+          required: false
+        - name: stage
+          label: Stage
+          widget: Stage
+          required: false
+        summary: '{{class_name}}'
+      - name: scholarships
+        label: Scholarships and bursaries
+        widget: text
+        required: false
+    - name: fees
+      label: Fees
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: public
+        label: Show fees publicly
+        widget: boolean
+        required: false
+        default: true
+      - name: private_message
+        label: Message when hidden
+        widget: text
+        required: false
+      - name: tables
+        label: Fee tables
+        widget: list
+        required: false
+        fields:
+        - name: title
+          label: Title
+          widget: Title
+          required: false
+        - name: note
+          label: Note
+          widget: Note
+          required: false
+        - name: rows
+          label: Rows
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Item
+            required: false
+          - name: amount
+            label: Amount
+            widget: Amount
+            required: false
+            hint: Number, e.g. 250000
+          - name: note
+            label: Note
+            widget: Note
+            required: false
+          summary: '{{label}}'
+        summary: '{{title}}'
+      - name: bank_name
+        label: Bank name
+        widget: Bank
+        required: false
+      - name: account_name
+        label: Account name
+        widget: Account name
+        required: false
+      - name: account_number
+        label: Account number
+        widget: Account number
+        required: false
+      - name: pay_note
+        label: Payment note
+        widget: text
+        required: false
+    - name: results
+      label: Results and awards
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: numbers
+        label: Numbers
+        widget: list
+        required: false
+        fields:
+        - name: number
+          label: Number
+          widget: Number
+          required: false
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: year
+          label: Year
+          widget: Year
+          required: false
+        summary: '{{label}}'
+      - name: awards
+        label: Awards
+        widget: list
+        required: false
+        fields:
+        - name: title
+          label: Title
+          widget: Title
+          required: false
+        - name: text
+          label: Text
+          widget: text
+          required: false
+        summary: '{{title}}'
+    - name: clubs
+      label: Clubs and activities
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: stage
+        label: Stage
+        widget: Stage
+        required: false
+      - name: day
+        label: Day
+        widget: Day or time
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      summary: '{{name}}'
+    - name: facilities
+      label: Facilities
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+      summary: '{{title}}'
+    - name: families
+      label: Current families
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: portal
+        label: Portal button
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: link
+          label: Link
+          widget: Link
+          required: false
+        - name: text
+          label: Text
+          widget: Note
+          required: false
+      - name: contacts
+        label: Who to contact
+        widget: list
+        required: false
+        fields:
+        - name: office
+          label: Office
+          widget: Office
+          required: false
+        - name: topic
+          label: Topic
+          widget: For
+          required: false
+        - name: phone
+          label: Phone
+          widget: Phone
+          required: false
+        - name: whatsapp
+          label: Whatsapp
+          widget: WhatsApp
+          required: false
+        - name: email
+          label: Email
+          widget: Email
+          required: false
+        summary: '{{office}}'
+      - name: uniform
+        label: Uniform and books
+        widget: text
+        required: false
+      - name: download_categories
+        label: Download categories
+        widget: Document types shown here
+        required: false
+        hint: Comma separated, e.g. Uniform, Book list, Timetable
+      - name: transport
+        label: Bus routes
+        widget: list
+        required: false
+        fields:
+        - name: route
+          label: Route
+          widget: Route
+          required: false
+        - name: stops
+          label: Stops
+          widget: Stops
+          required: false
+        - name: time
+          label: Time
+          widget: Pickup time
+          required: false
+        summary: '{{route}}'
+      - name: menu
+        label: Canteen menu
+        widget: list
+        required: false
+        fields:
+        - name: day
+          label: Day
+          widget: Day
+          required: false
+        - name: meal
+          label: Meal
+          widget: Meal
+          required: false
+        summary: '{{day}}'
+      - name: pta
+        label: PTA
+        widget: text
+        required: false
+      - name: wellbeing
+        label: Wellbeing and safeguarding
+        widget: text
+        required: false
+    - name: tours
+      label: Open day and tours
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: Event title
+        required: false
+      - name: date
+        label: Date
+        widget: Date and time
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00'
+      - name: venue
+        label: Venue
+        widget: Venue
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+    - name: voices
+      label: Parent and alumni voices
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: role
+        label: Role
+        widget: Role
+        required: false
+      - name: text
+        label: Words
+        widget: text
+        required: false
+      - name: photo
+        label: Photo
+        widget: image
+        required: false
+      summary: '{{name}}'
+    - name: careers
+      label: Careers
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: intro
+        label: Introduction
+        widget: text
+        required: false
+      - name: vacancies
+        label: Vacancies
+        widget: list
+        required: false
+        fields:
+        - name: title
+          label: Title
+          widget: Role
+          required: false
+        - name: type
+          label: Type
+          widget: Type
+          required: false
+        - name: deadline
+          label: Deadline
+          widget: Deadline
+          required: false
+        - name: text
+          label: Text
+          widget: text
+          required: false
+        summary: '{{title}}'
+    - name: faq
+      label: FAQ
+      widget: list
+      required: false
+      fields:
+      - name: topic
+        label: Topic
+        widget: Topic
+        required: false
+      - name: q
+        label: Q
+        widget: Question
+        required: false
+      - name: a
+        label: Answer
+        widget: text
+        required: false
+      summary: '{{q}}'
+    - name: campuses
+      label: Campuses
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: address
+        label: Address
+        widget: text
+        required: false
+      - name: hours
+        label: Hours
+        widget: Hours
+        required: false
+      - name: phone
+        label: Phone
+        widget: Phone
+        required: false
+      - name: whatsapp
+        label: Whatsapp
+        widget: WhatsApp
+        required: false
+      - name: lat
+        label: Lat
+        widget: Latitude
+        required: false
+        hint: In Google Maps press and hold the spot, copy the first number.
+      - name: lng
+        label: Lng
+        widget: Longitude
+        required: false
+      summary: '{{name}}'
+    - name: forms
+      label: Forms
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: admission
+        label: Admission form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: enquiry
+        label: General enquiry
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: tour
+        label: Open day and tour booking
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: meeting
+        label: Parent-teacher meeting request
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: career
+        label: Job application
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: newsletter
+        label: Newsletter signup
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+    - name: privacy
+      label: Privacy notice under forms
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show
+        widget: boolean
+        required: false
+        default: true
+      - name: text
+        label: Text
+        widget: text
+        required: false
+    - name: whatsapp
+      label: WhatsApp button
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show
+        widget: boolean
+        required: false
+        default: true
+      - name: message
+        label: Opening message
+        widget: text
+        required: false
+    - name: footer
+      label: Footer
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: about
+        label: About line
+        widget: text
+        required: false
+      - name: links
+        label: Links
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+        summary: '{{label}}'
+      - name: social
+        label: Social
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Name
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+        summary: '{{label}}'
+      - name: legal
+        label: Legal and registration text
+        widget: text
+        required: false
+  - name: staff
+    label: Staff directory
+    file: staff.json
+    format: json
+    fields:
+    - name: items
+      label: Staff
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: role
+        label: Role
+        widget: Role
+        required: false
+      - name: stage
+        label: Stage
+        widget: Stage
+        required: false
+      - name: photo
+        label: Photo
+        widget: image
+        required: false
+      - name: bio
+        label: Short bio
+        widget: text
+        required: false
+      - name: email
+        label: Email
+        widget: Email
+        required: false
+      summary: '{{name}}'
+  - name: news
+    label: News
+    file: news.json
+    format: json
+    fields:
+    - name: items
+      label: Stories
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: date
+        label: Date
+        widget: Date
+        required: false
+        hint: YYYY-MM-DD
+      - name: category
+        label: Category
+        widget: Category
+        required: false
+      - name: pinned
+        label: Pin first
+        widget: boolean
+        required: false
+        default: false
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+      - name: summary
+        label: Summary
+        widget: text
+        required: false
+      - name: body
+        label: Full text
+        widget: text
+        required: false
+      summary: '{{title}}'
+  - name: calendar
+    label: Calendar
+    file: calendar.json
+    format: json
+    fields:
+    - name: items
+      label: Dates
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: date
+        label: Date
+        widget: Start
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00. Past dates hide automatically.'
+      - name: end
+        label: End
+        widget: End (optional)
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00'
+      - name: type
+        label: Type
+        widget: select
+        required: false
+        options:
+        - Term
+        - Holiday
+        - Exam
+        - Event
+        - Boarding
+        - Meeting
+      - name: boarding
+        label: Boarding related
+        widget: boolean
+        required: false
+        default: false
+      - name: text
+        label: Details
+        widget: text
+        required: false
+      - name: keep_past
+        label: Keep showing after the date
+        widget: boolean
+        required: false
+        default: false
+      summary: '{{title}}'
+  - name: documents
+    label: Documents and downloads
+    file: documents.json
+    format: json
+    fields:
+    - name: items
+      label: Documents
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: category
+        label: Category
+        widget: Type
+        required: false
+        hint: Admissions, Newsletter, Uniform, Book list, Timetable, Policy, Form
+      - name: date
+        label: Date
+        widget: Date
+        required: false
+        hint: YYYY-MM-DD
+      - name: description
+        label: Description
+        widget: Short description
+        required: false
+      - name: file
+        label: file
+        widget: File
+        required: false
+      - name: link
+        label: Link
+        widget: Or a link
+        required: false
+      summary: '{{title}}'
+  - name: gallery
+    label: Photo albums
+    file: gallery.json
+    format: json
+    fields:
+    - name: items
+      label: Albums
+      widget: list
+      required: false
+      fields:
+      - name: album
+        label: Album
+        widget: Album name
+        required: false
+      - name: date
+        label: Date
+        widget: Date
+        required: false
+        hint: YYYY-MM-DD
+      - name: photos
+        label: Photos
+        widget: list
+        required: false
+        fields:
+        - name: image
+          label: Photo
+          widget: image
+          required: false
+        - name: caption
+          label: Caption
+          widget: Caption
+          required: false
+        summary: '{{caption}}'
+      summary: '{{album}}'

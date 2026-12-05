@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "name": "Placeholder Name",
+      "role": "Head of Nursery",
+      "stage": "Nursery",
+      "photo": "",
+      "bio": "Short bio goes here.",
+      "email": ""
+    },
+    {
+      "name": "Placeholder Name",
+      "role": "Head of Primary",
+      "stage": "Primary",
+      "photo": "",
+      "bio": "Short bio goes here.",
+      "email": ""
+    },
+    {
+      "name": "Placeholder Name",
+      "role": "Head of Secondary",
+      "stage": "Secondary",
+      "photo": "",
+      "bio": "Short bio goes here.",
+      "email": ""
+    },
+    {
+      "name": "Placeholder Name",
+      "role": "Teacher",
+      "stage": "Secondary",
+      "photo": "",
+      "bio": "",
+      "email": ""
+    }
+  ]
+}

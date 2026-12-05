@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "title": "School prospectus (placeholder)",
+      "category": "Admissions",
+      "date": "2026-11-01",
+      "description": "Upload the PDF in the admin.",
+      "file": "",
+      "link": ""
+    },
+    {
+      "title": "Uniform list (placeholder)",
+      "category": "Uniform",
+      "date": "2026-11-01",
+      "description": "",
+      "file": "",
+      "link": ""
+    },
+    {
+      "title": "Newsletter, placeholder issue",
+      "category": "Newsletter",
+      "date": "2026-11-20",
+      "description": "",
+      "file": "",
+      "link": ""
+    },
+    {
+      "title": "Safeguarding policy (placeholder)",
+      "category": "Policy",
+      "date": "2026-09-01",
+      "description": "",
+      "file": "",
+      "link": ""
+    }
+  ]
+}

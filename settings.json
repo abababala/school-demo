@@ -18,20 +18,24 @@
     "symbol": "₦"
   },
   "theme": {
-    "cover": "#3a2216",
-    "cover_text": "#f6ece0",
-    "paper": "#fdfaf6",
-    "paper2": "#f3ebe1",
-    "ink": "#2b1a10",
-    "muted": "#7a6656",
-    "accent": "#a1633a",
-    "line": "#d8c8b8",
-    "layout": "sheets",
+    "cover": "#4a2c7a",
+    "cover_text": "#f5eefc",
+    "desk": "#e9e2f3",
+    "paper": "#ffffff",
+    "paper2": "#f7f2fc",
+    "ink": "#2a1836",
+    "muted": "#6f6180",
+    "accent": "#8c1d3f",
+    "accent2": "#5b3a94",
+    "line": "#d6cde8",
+    "margin_line": "#b4234b",
+    "mark": "#e6d3f4",
+    "layout": "notebook",
+    "hand_font": "Manrope",
     "heading_weight": "300",
-    "radius": 2,
+    "radius": 6,
     "base_size": 16,
     "content_width": 1040,
-    "crest_opacity": 0.06,
     "motion": true
   },
   "switches": {
@@ -68,13 +72,14 @@
     "families_pta": true,
     "families_wellbeing": true,
     "tour_countdown": true,
-    "crest_watermark": true,
-    "text_toggle": true,
+    "doodles": true,
+    "holes": true,
+    "cover_label": true,
+    "text_toggle": false,
     "wa_float": true,
     "notices": true,
     "term_banner": true,
-    "newsletter_signup": true,
-    "toc_in_cover": true
+    "newsletter_signup": true
   },
   "maintenance": {
     "enabled": false,
@@ -100,6 +105,20 @@
     "cta_link": "#admissions"
   },
   "cover": {
+    "label": [
+      {
+        "label": "Name",
+        "value": "School Name"
+      },
+      {
+        "label": "Subject",
+        "value": "Prospectus 2027/2028"
+      },
+      {
+        "label": "Class",
+        "value": "Nursery to Secondary"
+      }
+    ],
     "photo": "",
     "overlay": 0.6,
     "session": "Prospectus 2027/2028",

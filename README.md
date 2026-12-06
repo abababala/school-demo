@@ -1,4 +1,4 @@
-# School prospectus site: setup (works from a phone)
+# School site (exercise book style): setup (works from a phone)
 
 Repo: abababala/school-demo, branch main. Already set in config.yml.
 
@@ -17,20 +17,20 @@ GitHub profile photo, Settings, Developer settings, Personal access tokens, Fine
 Open https://abababala.github.io/school-demo/admin.html , choose Sign in with token, paste it.
 
 ## Where things are in the admin
-- Settings and content: name, crest, motto, colors, page style, the Switches group (every block on or off), cover, chapters (order, on/off, titles, colors), principal letter, stages, boarding, admissions, fees, results, clubs, facilities, families, open day, voices, careers, FAQ, campuses, all 6 forms, privacy notice, footer.
+- Settings and content: name, crest, motto, colors, page style, the Switches group (every block on or off), cover and its name label, pages (order, on/off, titles, colors), principal letter, stages, boarding, admissions, fees, results, clubs, facilities, families, open day, voices, careers, FAQ, campuses, all 6 forms, privacy notice, footer.
 - Staff directory, News, Calendar, Documents and downloads, Photo albums: one screen each.
 
 ## Set up first
 1. School: name, initials, motto, crest (upload a PNG with a transparent background).
-2. Colors: brown and white are the starting palette. Change them under Look and colors.
+2. Colors: purple and maroon are the starting palette. Change any of them under Look and colors, including the ruled lines, margin line and highlighter.
 3. Forms: paste a Formspree URL (or similar) as the endpoint in each form you use, then test. Turn off forms you don't need.
-4. Documents: upload PDFs. The "Type" decides where they show: Admissions, Newsletter, Uniform, Book list, Timetable appear in the matching chapters. Any type also shows in Documents and policies.
+4. Documents: upload PDFs. The "Type" decides where they show: Admissions, Newsletter, Uniform, Book list, Timetable appear in the matching pages. Any type also shows in Documents and policies.
 5. Privacy notice: write one that fits how the school handles children's data, and check what rules apply to it.
 
 ## Things to know
 - Saving in the admin updates the live site in 1 to 3 minutes. Dates look like 2027-01-15T16:00:00+01:00. Past calendar dates hide on their own.
-- The contents list and chapter numbers build themselves from the chapters you switch on.
+- The Menu button follows the pages you switch on, in the order you set. Handwriting style for notes defaults to Manrope, and you can pick a handwriting font under Look and colors.
 - No parent or student logins, fee payments or results lookup: this is a static site. Use the Portal button to link to an existing system.
 - Only publish photos of children the school has permission to use.
 - Share previews (the image and text WhatsApp shows for the link) are set in the og: lines at the top of index.html.
-- Printing the page gives a clean prospectus layout, one chapter per page.
+- Printing the page gives a clean layout, one page per section.
